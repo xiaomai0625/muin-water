@@ -1,0 +1,13 @@
+# 本地临时文件
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 本地测试用浏览器配置、依赖
+.chrome-profile*/
+node_modules/
+
+# 备份文件（可能含 API Key，不要上传）
+xiaoshouji-backup*.json
+*.zip
